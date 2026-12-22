@@ -25,7 +25,7 @@ Interesado en el desarrollo de software, la creación de aplicaciones web y la s
 📫 **Contactame:** 
 - 💼 LinkedIn: [Perfil LinkedIn](https://www.linkedin.com/in/john-jairo-gomez-munevar-9674bb314)
 - 📧 Email: gomezmunevarj2003@gmail.com
-
+- 📱 Cel: +57 319 4963161
 ### 🔥 GitHub Statistics
 
 <div align="center">
